@@ -10,7 +10,7 @@
 
 ### The accuracy obtained is 91.7%
 
-![Alt text](https://github.com/devnac221990/ICP_10-KDM/blob/main/Screenshots/Question1/8.%20Building%20Deep%20learning%20Model.JPG?raw=true)
+![Alt text](https://github.com/devnac221990/ICP_10-KDM/blob/main/Screenshots/Question1/6.%20Sample%20negative%20and%20neutral%20samples.JPG?raw=true)
 ![Alt text](https://github.com/devnac221990/ICP_10-KDM/blob/main/Screenshots/Question1/10.%20Fit%20and%20evaluate%20the%20model.JPG?raw=true)
 
 ### 2nd Set - There are 5 dense layers in the deep learning model and the dropout ratio is 0.4 and the sample size is 6000
