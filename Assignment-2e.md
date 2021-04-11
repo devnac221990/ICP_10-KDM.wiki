@@ -16,7 +16,7 @@
 
 ### The accuracy obtained is the lowest 86.7%
 
-![Alt text](https://github.com/devnac221990/ICP_10-KDM/blob/main/Screenshots/2nd%20set%20of%20parameters/6.%20Model%20Score.JPG?raw=true)
+![Alt text](https://github.com/devnac221990/ICP_10-KDM/blob/main/Screenshots/2nd%20set%20of%20parameters/5.%20Fit%20the%20model.JPG?raw=true)
 ![Alt text](https://github.com/devnac221990/ICP_10-KDM/blob/main/Screenshots/1st%20iteration/4.%20Layers%20in%20model.JPG?raw=true)
 
 ### 3rd Set - There are 4 layers in the model and dropout ratio is set to 0.5 and the batch size is 256
