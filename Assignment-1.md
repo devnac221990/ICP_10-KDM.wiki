@@ -51,6 +51,7 @@
 ### The model is compiled with categorical_crossentropy as the loss function and adam optimizer. early_stop is defined to check the learning of the model and stop further learning if the validation accuracy stops improving.
 
 ![Alt text](https://github.com/devnac221990/ICP_10-KDM/blob/main/Screenshots/Question1/8.%20One%20hot%20encoding%20and%20splitting%20the%20dataset%20test%20and%20train.JPG?raw=true)
+![Alt text](https://github.com/devnac221990/ICP_10-KDM/blob/main/Screenshots/Question1/8.%20Building%20Deep%20learning%20Model.JPG?raw=true)
 
 ## 10. AFter creating the model we fit the model on our testing dataset to check the accuracy of the model, the batch size is kept as 256 and number of epochs 100. 
 
