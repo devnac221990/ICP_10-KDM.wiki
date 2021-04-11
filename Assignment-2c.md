@@ -2,7 +2,7 @@
 
 ## Result of four different dropout ratio inputs on the accuracy of the model
 
-[Alt text](https://github.com/devnac221990/ICP_10-KDM/blob/main/Screenshots/Question%202c/Dropout%20ratio%201.JPG?raw=true)
+![Alt text](https://github.com/devnac221990/ICP_10-KDM/blob/main/Screenshots/Question%202c/Dropout%20ratio%201.JPG?raw=true)
 
 ### From the above observations, we can see the changes observed in the accuracy of the model using different dropout ratios.
 
